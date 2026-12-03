@@ -53,10 +53,10 @@ function initParallax() {
         / rect.height;
 
       const normalizedX =
-        (mouseX - 0.5) * 2;
+        (mouseX - 0.5) * 0.5;
 
       const normalizedY =
-        (mouseY - 0.5) * 2;
+        (mouseY - 0.5) * 0.5;
 
       const moveX =
         normalizedX
@@ -123,6 +123,10 @@ async function animateHomepage() {
   const scrollIndicator =
     document.querySelector(".scroll-indicator");
 
+  if (!title || !typewriter || !cursor || !background || !overlay || !info || !scrollIndicator) {
+    return;
+  }
+
   await sleep(600);
 
 
@@ -167,12 +171,55 @@ async function animateHomepage() {
 
 }
 
-window.addEventListener(
-  "DOMContentLoaded",
-  () => {
+function restoreHomepage(){
 
-    animateHomepage();
+  const title = document.querySelector("#hero-title");
+  const typewriter = document.querySelector("#typewriter");
+  const cursor = document.querySelector(".cursor");
+  const info = document.querySelector(".hero-info");
+
+  if (!title || !typewriter || !cursor || !info) {
+    return;
+  }
+
+  typewriter.textContent = "Kash Projects";
+  cursor.classList.add("hidden");
+  title.classList.add("title-positioned");
+  info.classList.add("visible");
+
+}
+
+window.addEventListener("DOMContentLoaded", async () => {
+
+    // Parallax should work on every page
     initParallax();
 
-  }
-);
+    const isHomepage =
+        document.querySelector(".hero-content") !== null;
+
+    if (isHomepage) {
+
+        await animateHomepage();
+
+    } else {
+        const background =
+            document.querySelector(".hero-background");
+
+        const overlay =
+            document.querySelector(".hero-overlay");
+
+        background?.classList.add(
+            "focused",
+            "parallax-ready"
+        );
+
+        overlay?.classList.add(
+            "focused",
+            "project-mode"
+        );
+
+    }
+
+    document.documentElement.classList.add("homepage-ready");
+
+});
