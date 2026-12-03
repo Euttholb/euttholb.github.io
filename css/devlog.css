@@ -1,0 +1,217 @@
+.devlog {
+    width: min(1100px, 100%);
+    min-height: 100%;
+
+    margin: 0 auto;
+
+    padding:
+        clamp(2rem, 6vh, 5rem)
+        var(--page-padding)
+        8rem;
+
+    font-family:
+        "Helvetica Neue",
+        Helvetica,
+        Arial,
+        sans-serif;
+
+    color: var(--foreground);
+
+    text-align: center;
+}
+
+.devlog h1 {
+    font-size: clamp(2.8rem, 6vw, 5rem);
+
+    font-weight: 300;
+    letter-spacing: -0.055em;
+
+    margin: 2rem 0;
+
+    color: var(--foreground);
+}
+
+.devlog h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+
+    font-weight: 400;
+
+    margin-top: 2.5rem;
+
+    color: var(--foreground);
+}
+
+.devlog h3 {
+    font-size: 1.25rem;
+    font-weight: 500;
+
+    color: var(--foreground);
+}
+
+
+.devlog p {
+    font-size: clamp(0.95rem, 1.5vw, 1.1rem);
+
+    line-height: 1.8;
+
+    color: var(--foreground);
+
+    margin: 1.25rem 0;
+
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+}
+
+.devlog ul,
+.devlog ol {
+    color: var(--foreground);
+
+    line-height: 1.8;
+
+    text-align: left;
+}
+
+.devlog #writingPost {
+    text-align: left;
+    background: rgba(0, 0, 0, 0.20);
+
+    padding: clamp(1rem, 4vw, 3rem);
+
+    border: 1px solid rgba(247, 241, 222, 0.12);
+
+    border-radius: 10px;
+}
+
+
+.devlog #navBar,
+.devlog-nav {
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 2rem;
+
+    margin-bottom: 2rem;
+}
+
+.devlog a {
+    color: #ebe5c2;
+
+    text-decoration: none;
+
+    border-bottom:
+        1px solid rgba(235, 229, 194, 0.6);
+
+    transition:
+        color 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.devlog a:hover {
+    color: white;
+
+    border-color: white;
+}
+
+.devlog article {
+    margin: 3rem 0;
+}
+
+.devlog hr {
+    border: none;
+
+    height: 1px;
+
+    background: rgba(247, 241, 222, 0.3);
+
+    margin: 2rem 0;
+}
+
+.devlog img {
+    max-width: 100%;
+    height: auto;
+}
+
+.devlog .sampleImage {
+    width: 100%;
+    max-width: 800px;
+
+    height: auto;
+
+    border-radius: 8px;
+}
+
+.devlog #scoundrelIcon {
+    image-rendering: pixelated;
+}
+
+.devlog #playScoundrel {
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 0.8rem 1.5rem;
+
+    color: var(--foreground);
+
+    text-decoration: none;
+
+    border: 1px solid rgba(247, 241, 222, 0.4);
+    border-radius: 8px;
+
+    background: rgba(0, 0, 0, 0.2);
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease;
+}
+
+.devlog #playScoundrel:hover {
+    background: rgba(173, 0, 0, 0.6);
+
+    color: white;
+}
+
+
+.devlog #titlekash {
+    color: #EBD5AB;
+
+    text-shadow: 3px 3px 0 #628141;
+}
+
+.devlog pre {
+    background: rgba(0, 0, 0, 0.45);
+
+    padding: 1.5rem;
+
+    border-radius: 8px;
+
+    text-align: left;
+
+    overflow-x: auto;
+}
+
+.devlog code {
+    font-family: Consolas, monospace;
+}
+
+@media (max-width: 700px) {
+
+    .devlog {
+        padding:
+            2rem
+            var(--page-padding)
+            4rem;
+    }
+
+    .devlog #navBar,
+    .devlog-nav {
+        gap: 1.25rem;
+    }
+
+    .devlog article {
+        margin: 2rem 0;
+    }
+
+}
