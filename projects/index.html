@@ -1,64 +1,147 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/jpg" href="../assetts/KPIcon.png">
-    <link rel="stylesheet" href="../css/style1.css">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon"
+          type="image/png"
+          href="../assetts/KPIcon.png">
+
+    <link rel="stylesheet"
+          href="../css/homepage2.css">
+
+    <link rel="stylesheet"
+          href="../css/projects.css">
+
     <title>Kash Projects | Project Page</title>
+
 </head>
 
-<body id="projectPage">
-    <header>
-        <h1 style="text-align: center;">Projects</h1>
-    </header>
-    <hr>
-    <br>
-    <nav id="navBar">
-        <a href="/euttholb.github.io/index.html"
-           title="Back to homepage">
-        Home
-        </a>
-        <a href="https://github.com/Euttholb"
-            title="Link to my Github">
-        Github
-        </a>
-    </nav>
+<body>
+    <main class="hero">
 
-    <main>
-        
-        <article id="kashProjectsPost">
-            <img src="../assetts/KPIcon.png" height="150px" id="kashIcon">
-            <div>
-                <h2>Kash Projects</h2>
-                <p>A full stack project that doubles as a portfolio</p>
-                <a href="kashProjects.html">
-                    Kash Projects Devlog
-                </a>
-            </div>
-        </article>
+        <div class="hero-background focused parallax-ready"></div>
 
-        <article id="scoundrelPost">
-            <img src="../assetts/scoundrelIcon.png" height="150px" id="scoundrelIcon">
-            <div>
-                <h2>Scoundrel WebGL</h2>
-                <p> A card game developed in WebGL.</p>
-                <a href="scoundrelArticle.html">
-                    Scoundrel Devlog
-                </a>
-            </div>
-        </article>
+        <div class="hero-overlay focused project-mode"></div>
 
-        <article id="neptrPost">
-            <img src="../assetts/puppypi.jpeg" height="150px" id="dogImg" style="border-radius: 15%;">
-            <div>
-                <h2>Neptr</h2>
-                <p>A quadruped robot that utilizes a Raspberry Pi, Python, and ROS all connected to a Steamdeck.</p>
-                <p>This was in collaboration with three Friends in our Senior Design class.</p>
-                <a href="neptrArticle.html">
-                    Neptr Devlog
-                </a>
-            </div>
-        </article>
-    </main>
+        <div id="page-content">
+        <main id="page-content">
+
+            <section class="projects-view">
+
+                <header>
+                    <h1 class="page-title">Projects</h1>
+                </header>
+
+                <nav class="project-nav">
+
+                    <a href="../index.html"
+                    title="Back to homepage"
+                    data-nav>
+                        Home
+                    </a>
+
+                    <a href="https://github.com/Euttholb"
+                    title="Link to my Github">
+                        Github
+                    </a>
+
+                </nav>
+
+                <div class="projects-grid">
+
+                    <article class="project-card"
+                            id="kashProjectsPost">
+
+                        <img src="../assetts/KPIcon.png"
+                            id="kashIcon"
+                            alt="Kash Projects">
+
+                        <div class="project-info">
+
+                            <h2>Kash Projects</h2>
+
+                            <p>
+                                A full stack project that doubles
+                                as a portfolio.
+                            </p>
+
+                            <a href="kashProjects.html" data-nav>
+                                Kash Projects Devlog
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="project-card"
+                            id="scoundrelPost">
+
+                        <img src="../assetts/scoundrelIcon.png"
+                            id="scoundrelIcon"
+                            alt="Scoundrel">
+
+                        <div class="project-info">
+
+                            <h2>Scoundrel WebGL</h2>
+
+                            <p>
+                                A card game developed in WebGL.
+                            </p>
+
+                            <a href="scoundrelArticle.html" data-nav>
+                                Scoundrel Devlog
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="project-card"
+                            id="neptrPost">
+
+                        <img src="../assetts/puppypi.jpeg"
+                            id="dogImg"
+                            alt="Neptr quadruped robot">
+
+                        <div class="project-info">
+
+                            <h2>Neptr</h2>
+
+                            <p>
+                                A quadruped robot that utilizes
+                                a Raspberry Pi, Python, and ROS,
+                                all connected to a Steam Deck.
+                            </p>
+
+                            <p>
+                                This was in collaboration with
+                                three friends in our Senior
+                                Design class.
+                            </p>
+
+                            <a href="neptrArticle.html" data-nav>
+                                Neptr Devlog
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <script src="../js/homepage2.js"></script>
+        <script src="../js/navigation.js"></script>
 </body>
+
+</html>
