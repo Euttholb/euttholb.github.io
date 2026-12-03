@@ -1,0 +1,188 @@
+.projects-view{
+    width:100%;
+    min-height: 100%;
+
+    padding: clamp(2rem, 8vh, 6rem)
+             var(--page-padding);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    color: var(--foreground);
+}
+
+.page-title{
+    font-size: clamp(3rem, 6vw, 6rem);
+    font-weight: 300;
+
+    letter-spacing: -0.055em;
+
+    margin: 0 0 1rem;
+}
+
+.project-nav{
+    display: flex;
+    gap: 2rem;
+
+    margin-bottom: 3rem;
+}
+
+.project-nav a,
+.project-card a{
+    color: var(--foreground);
+
+    text-decoration: none;
+    border-bottom: 1px solid rgba(235,229,194,0.6);
+}
+
+.projects-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: clamp(1rem, 3vw, 3rem);
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+
+  padding: 2rem;
+
+  background: rgba(0, 0, 0, 0.20);
+  border: 1px solid rgba(247, 241, 222, 0.25);
+
+  border-radius: 8px;
+
+  backdrop-filter: blur(8px);
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.project-card img {
+  width: 100%;
+  height: 180px;
+
+  object-fit: contain;
+
+  border-radius: 8px;
+}
+
+.project-card h2 {
+  font-size: 1.5rem;
+  font-weight: 400;
+
+  margin-top: 1.5rem;
+}
+
+.project-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.project-card a {
+  align-self: flex-start;
+
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+@media (max-width: 1000px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-view {
+    justify-content: flex-start;
+  }
+}
+
+#page-content:not(.is-hidden) .project-card {
+  animation: revealCard 0.6s ease both;
+}
+
+.project-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.project-card:nth-child(2) {
+  animation-delay: 0.25s;
+}
+
+.project-card:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes revealCard {
+  from {
+    opacity: 0;
+    translate: 0 25px;
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #page-content,
+  .project-card {
+    transition: none;
+    animation: none;
+  }
+}
+
+/* Preserve image renders */
+
+#scoundrelIcon {
+    image-rendering: pixelated;
+}
+
+
+/* Rounded image for Neptr */
+
+#dogImg {
+    border-radius: 15%;
+}
+
+
+/* Project descriptions */
+
+.project-info {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+}
+
+
+/* Keep devlog links at the bottom of cards*/
+
+.project-info a {
+    margin-top: auto;
+}
+
+
+/* Preserve original image scale for devlogs */
+
+.sampleImage {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+}
