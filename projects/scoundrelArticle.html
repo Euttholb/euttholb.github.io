@@ -4,125 +4,153 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/jpg" href="../assetts/KPIcon.png">
-    <link rel="stylesheet" href="../css/style1.css">
+    <link rel="stylesheet" href="../css/homepage2.css">
+    <link rel="stylesheet" href="../css/projects.css">
+    <link rel="stylesheet" href="../css/devlog.css">
     <title>Kash Projects | Scoundrel</title>
 </head>
 
-<body id="homePage">
-    <header>
-        <h1 style="text-align: center;">Projects: Scoundrel</h1>
-    </header>
-    <hr>
-    <br>
-    <nav id="navBar">
-        <a href="/euttholb.github.io/index.html"
-           title="Back to homepage">
-        Home
-        </a>
-        <a href="https://github.com/Euttholb"
-            title="Link to my Github">
-        Github
-        </a>
-    </nav>
+<body>
+    <main class="hero">
 
-    <main>
-        <div id="writingPost">
-            <article>
-                <h2>12/9/2025</h2>
-                <p>Scoundrel was the second major project I've made while in my Undergrad. It served as a final project for my
-                   Computer Graphics course. This class had a bunch of ups and downs, mainly because our professor dove us headfirst into WebGL and Javascript
-                   without anyone else having any kind of experience with the language or the WebGL library. Combined with the weird ways browsers try to automatically 
-                   fix any errors in code, it's really easy to miss a simple bug. WebGL has very particular parameters too. In the end, it was a fun project to try, and I have plans
-                   to expand upon it now that the game can be played on Kash Projects!</p>
+        <div class="hero-background
+                    focused
+                    parallax-ready
+                    devlog-mode">
+        </div>
+
+        <div class="hero-overlay
+                    focused
+                    devlog-mode">
+        </div>
+
+        <div id="page-content">
+
+            <section class="devlog">
+
+                <header>
+                    <h1>Projects: Scoundrel</h1>
+                </header>
+
+               <nav id="navBar">
+
+                    <a href="index.html" data-nav>
+                        Projects
+                    </a>
+
+                    <a href="../index.html" data-nav>
+                        Home
+                    </a>
+
+                    <a href="https://github.com/Euttholb">
+                        Github
+                    </a>
+
+                </nav>
+
+                <hr>
                 
-                <p>I ran into the game while looking for different card games to play when I was bored, Scoundrel wasn't even my first choice for the computer graphics project - but the moment I started playing it, ideas for the development started flowing easily. 
-                   That was when I knew I had to at least try. Anyone who has tried making a game before, will understand how tedious even a simple game like this can be to create, especially in 5 days as a full-time student and full time-time employee.
-                </p>
-                <br>
-                <p>Before I talk about the development process, 
-                   Scoundrel was created by Zach Gage and Kurt Bieg, and the rules can be found <a href="http://stfj.net/art/2011/Scoundrel.pdf"> here</a>!
-                </p>
-                <br>
-                <h2>Where to Begin?</h2>
-                <p>
-                    Any time you plan for a game (or any project for that matter) you write so many features and elements that you think are necessary, like an interactive menu screen, leaderboard, sounds, 
-                    textures, animations, the list can be endless. However that list can get overwhelming so fast and what would be a small project quickly cascades into something you don't even know where to
-                    begin. I've mentioned this before, but seriously, sometimes you just have to take a step back and just start <b>simple</b>.  
-                </p>
-            </article>
-                
-            <article>
-                <h2>Starting Out</h2>
-                <p> Overwhelmed with possibility, I had to remind myself multiple times to keep things simple. The game does not need to be the most polished, nice-looking revolutionary thing out there. I just needed
-                    something rugged to showcase the mechanics first and iron out any bugs from the code. When writing out the fundamentals of the game, it can be listed out as:
-                </p>
-                <ul>
-                    <li>The constant variables (Health, Weapon, Durability)</li>
-                    <br>
-                    <li>A "deck" of cards with random drawing for room generation</li>
-                    <br>
-                    <li>Basic interactivity (clickable boxes, digestible UI)</li>    
-                </ul>
-                <p>Those three points alone give me a great starting point. I did not need a start screen or game over screen, and basic logical bugs like your health going beyond zero
-                    can be overlooked at this stage because all we need is for our core functions to work sufficiently before we add complexity. 
-                </p>
-                <img src="../assetts/scoundrelClip1.gif" alt="The first rugged iteration of Scoundrel" 
-                    class="sampleImage">
-                <p>After about two days of solid work, the format was incredibly rugged, no colors, no textures, just text to tell me what "card" I am looking at
-                   and play the game to test the mechanics. It was really fun to see even this much on the screen starting out, as the work I was putting out
-                   was no longer boilerplate copy/pasted from my professor to work on homework, I was officially on my own in an endless sandbox.
-                </p>
-            </article>
+                <div id="writingPost">
+                    <article>
+                        <h2>12/9/2025</h2>
+                        <p>Scoundrel was the second major project I've made while in my Undergrad. It served as a final project for my
+                        Computer Graphics course. This class had a bunch of ups and downs, mainly because our professor dove us headfirst into WebGL and Javascript
+                        without anyone else having any kind of experience with the language or the WebGL library. Combined with the weird ways browsers try to automatically 
+                        fix any errors in code, it's really easy to miss a simple bug. WebGL has very particular parameters too. In the end, it was a fun project to try, and I have plans
+                        to expand upon it now that the game can be played on Kash Projects!</p>
+                        
+                        <p>I ran into the game while looking for different card games to play when I was bored, Scoundrel wasn't even my first choice for the computer graphics project - but the moment I started playing it, ideas for the development started flowing easily. 
+                        That was when I knew I had to at least try. Anyone who has tried making a game before, will understand how tedious even a simple game like this can be to create, especially in 5 days as a full-time student and full time-time employee.
+                        </p>
+                        <br>
+                        <p>Before I talk about the development process, 
+                        Scoundrel was created by Zach Gage and Kurt Bieg, and the rules can be found <a href="http://stfj.net/art/2011/Scoundrel.pdf"> here</a>!
+                        </p>
+                        <br>
+                        <h2>Where to Begin?</h2>
+                        <p>
+                            Any time you plan for a game (or any project for that matter) you write so many features and elements that you think are necessary, like an interactive menu screen, leaderboard, sounds, 
+                            textures, animations, the list can be endless. However that list can get overwhelming so fast and what would be a small project quickly cascades into something you don't even know where to
+                            begin. I've mentioned this before, but seriously, sometimes you just have to take a step back and just start <b>simple</b>.  
+                        </p>
+                    </article>
+                        
+                    <article>
+                        <h2>Starting Out</h2>
+                        <p> Overwhelmed with possibility, I had to remind myself multiple times to keep things simple. The game does not need to be the most polished, nice-looking revolutionary thing out there. I just needed
+                            something rugged to showcase the mechanics first and iron out any bugs from the code. When writing out the fundamentals of the game, it can be listed out as:
+                        </p>
+                        <ul>
+                            <li>The constant variables (Health, Weapon, Durability)</li>
+                            <br>
+                            <li>A "deck" of cards with random drawing for room generation</li>
+                            <br>
+                            <li>Basic interactivity (clickable boxes, digestible UI)</li>    
+                        </ul>
+                        <p>Those three points alone give me a great starting point. I did not need a start screen or game over screen, and basic logical bugs like your health going beyond zero
+                            can be overlooked at this stage because all we need is for our core functions to work sufficiently before we add complexity. 
+                        </p>
+                        <img src="../assetts/scoundrelClip1.gif" alt="The first rugged iteration of Scoundrel" 
+                            class="sampleImage">
+                        <p>After about two days of solid work, the format was incredibly rugged, no colors, no textures, just text to tell me what "card" I am looking at
+                        and play the game to test the mechanics. It was really fun to see even this much on the screen starting out, as the work I was putting out
+                        was no longer boilerplate copy/pasted from my professor to work on homework, I was officially on my own in an endless sandbox.
+                        </p>
+                    </article>
 
-            <article>
-                <h2>A Little More Each Time</h2>
-                <p>Day 3 primarily consisted of rapid prototyping. Constantly adding little things on top of the other, slowly but surely, I was getting somewhere. By adding colors to the blocks it was easier 
-                    for a user to determine if a "card" was used for healing/support, or if it was an enemy type. At this point I was also working on the game board itself and figuring out some type of layout that would be
-                    easy for the user to see their health and weapon card, the remaining cards in the dungeon and also the board table itself. I was trying to frame the table, so the user thinks the cards are laying on a board rather than
-                    just floating. 
-                </p>
-                <img src="../assetts/scoundrelClip2.gif" alt="Layout and logic testing" 
-                    class="sampleImage">
-            </article>
+                    <article>
+                        <h2>A Little More Each Time</h2>
+                        <p>Day 3 primarily consisted of rapid prototyping. Constantly adding little things on top of the other, slowly but surely, I was getting somewhere. By adding colors to the blocks it was easier 
+                            for a user to determine if a "card" was used for healing/support, or if it was an enemy type. At this point I was also working on the game board itself and figuring out some type of layout that would be
+                            easy for the user to see their health and weapon card, the remaining cards in the dungeon and also the board table itself. I was trying to frame the table, so the user thinks the cards are laying on a board rather than
+                            just floating. 
+                        </p>
+                        <img src="../assetts/scoundrelClip2.gif" alt="Layout and logic testing" 
+                            class="sampleImage">
+                    </article>
 
-            <article>
-                <h2>Card Textures and Polishing</h2>
-                <p>Day 4 was where the project really came together. I thoroughly enjoyed attaching the textures to the clickboxes in WebGL. Adding the feature was frustrating at first, because trying to understand how WebGL 
-                   takes the coordinates of an image and splices them onto the vertices is really hard to grasp in my head. I thought it would be so cool to create my own custom textures, but for the sake of getting
-                   the project done on time, I had to use some free open source textures elsewhere as placeholder (credit goes towards <a href="https://nikoichu.itch.io/pixel-cards-free">Nikoichu</a> for this one!). When I revisit this project
-                   (soon!) I am definitely going to add my own textures, I just think that will be so cool to do.
-                </p>
-                <img src="../assetts/scoundrelScreenshot.png" alt="Snippet of source code for graphics rendering"
-                    class="sampleImage">
+                    <article>
+                        <h2>Card Textures and Polishing</h2>
+                        <p>Day 4 was where the project really came together. I thoroughly enjoyed attaching the textures to the clickboxes in WebGL. Adding the feature was frustrating at first, because trying to understand how WebGL 
+                        takes the coordinates of an image and splices them onto the vertices is really hard to grasp in my head. I thought it would be so cool to create my own custom textures, but for the sake of getting
+                        the project done on time, I had to use some free open source textures elsewhere as placeholder (credit goes towards <a href="https://nikoichu.itch.io/pixel-cards-free">Nikoichu</a> for this one!). When I revisit this project
+                        (soon!) I am definitely going to add my own textures, I just think that will be so cool to do.
+                        </p>
+                        <img src="../assetts/scoundrelScreenshot.png" alt="Snippet of source code for graphics rendering"
+                            class="sampleImage">
 
-                <p>This part is not necessary to know but I still find it interesting - This is the real bread and butter for loading the card textures and placing them onto the boxes that become the interactive cards on screen.
-                   To put simply, lines 271 - 288 grab a card image from the asset folder into a WebGL texture and loads them into memory, configures those values onto a buffer (defined earlier in the program), 
-                   and contains the vertices and coordinates of how the card should look when mapped onto the card. Lines 298 - 310 with the respective functions getCardTexture and drawCardTexture simply take values from the buffer
-                   and maps them onto appropriate card vertices. 
-                </p>
-                <img src="../assetts/scoundrelFinal.png" alt="Almost done!" 
-                     class="sampleImage">
-                <p> With that explanation out of the way, this is what you see when you play the game! It's pretty cool and although simple, I think it's elegant in that way. Once I got textures and rendering out of the way, the game 
-                    was pretty much done at this point. I had spent the remainder of Day 5, just polishing any bugs that I found, increasing the sizes of the cards, and changing the layout slightly to make it more navigable for the user.
-                    It was at this point that I finally added a "Play Game","Game Over" and "Win" screens. Even now writing this post, I remember the immense satisfaction I had creating this game and also finishing this project. This was also 
-                    the last project I wrote before graduating a week later and I felt overjoyed that I had such an awesome project made to finish off my Undergrad with. Nothing major or revolutionary, but something I got to passionately work on even if it was
-                    made quickly.
-                </p>
-            </article> 
-            <article>
-                <h2>Final Thoughts and Going Forward</h2>
-                <p>When presenting the project to my class, I was nervous about how it would be received at first because the rules for scoundrel can be kind of weird to understand at first, but after a few runs it's easy to catch on. I didn't want the game's slightly unusual rules
-                    to overshadow how polished the game itself was. Instead, everyone was super supportive and caught on rather quickly! All my classmates wanted to try to beat it too after I mentioned how difficult it is to actually win (it really is kind of hard!). From that point on,
-                    I kept theorizing how I could expand on this project further to support playing it online, instead of relying on curious players knowing how to copy a GitHub repository and run LiveServer to play. Now that I have this website, it is now
-                    possible for anyone to play!
-                </p>
-                 <a id="playScoundrel" href="scoundrel_copy/scoundrel.html">Play Scoundrel</a>
-                <p>Now that Scoundrel is on Kash Projects, I am working on a separate backend of this website to utilize an API that will support a leaderboard and account functionality to Scoundrel. Which counts as its own project.
-                   This combines many technologies and programming principles utilized in businesses, so I am absolutely excited to bring it to life and post about it in the future.
-                </p>
-                <br>
-                <p> For now, you can find more projects <a href="../projects/index.html">here</a>! Thanks for reading!</p>
-            </article>
+                        <p>This part is not necessary to know but I still find it interesting - This is the real bread and butter for loading the card textures and placing them onto the boxes that become the interactive cards on screen.
+                        To put simply, lines 271 - 288 grab a card image from the asset folder into a WebGL texture and loads them into memory, configures those values onto a buffer (defined earlier in the program), 
+                        and contains the vertices and coordinates of how the card should look when mapped onto the card. Lines 298 - 310 with the respective functions getCardTexture and drawCardTexture simply take values from the buffer
+                        and maps them onto appropriate card vertices. 
+                        </p>
+                        <img src="../assetts/scoundrelFinal.png" alt="Almost done!" 
+                            class="sampleImage">
+                        <p> With that explanation out of the way, this is what you see when you play the game! It's pretty cool and although simple, I think it's elegant in that way. Once I got textures and rendering out of the way, the game 
+                            was pretty much done at this point. I had spent the remainder of Day 5, just polishing any bugs that I found, increasing the sizes of the cards, and changing the layout slightly to make it more navigable for the user.
+                            It was at this point that I finally added a "Play Game","Game Over" and "Win" screens. Even now writing this post, I remember the immense satisfaction I had creating this game and also finishing this project. This was also 
+                            the last project I wrote before graduating a week later and I felt overjoyed that I had such an awesome project made to finish off my Undergrad with. Nothing major or revolutionary, but something I got to passionately work on even if it was
+                            made quickly.
+                        </p>
+                    </article> 
+                    <article>
+                        <h2>Final Thoughts and Going Forward</h2>
+                        <p>When presenting the project to my class, I was nervous about how it would be received at first because the rules for scoundrel can be kind of weird to understand at first, but after a few runs it's easy to catch on. I didn't want the game's slightly unusual rules
+                            to overshadow how polished the game itself was. Instead, everyone was super supportive and caught on rather quickly! All my classmates wanted to try to beat it too after I mentioned how difficult it is to actually win (it really is kind of hard!). From that point on,
+                            I kept theorizing how I could expand on this project further to support playing it online, instead of relying on curious players knowing how to copy a GitHub repository and run LiveServer to play. Now that I have this website, it is now
+                            possible for anyone to play!
+                        </p>
+                        <a id="playScoundrel" href="scoundrel_copy/scoundrel.html">Play Scoundrel</a>
+                        <p>Now that Scoundrel is on Kash Projects, I am working on a separate backend of this website to utilize an API that will support a leaderboard and account functionality to Scoundrel. Which counts as its own project.
+                        This combines many technologies and programming principles utilized in businesses, so I am absolutely excited to bring it to life and post about it in the future.
+                        </p>
+                        <br>
+                        <p> For now, you can find more projects <a href="../projects/index.html" data-nav>here</a> Thanks for reading!</p>
+                    </article>
+                </div>
+            </section>
         </div>
     </main>
+    <script src="../js/homepage2.js"></script>
+    <script src="../js/navigation.js"></script>
 </body>
