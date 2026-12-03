@@ -191,35 +191,43 @@ function restoreHomepage(){
 
 window.addEventListener("DOMContentLoaded", async () => {
 
-    // Parallax should work on every page
     initParallax();
+
 
     const isHomepage =
         document.querySelector(".hero-content") !== null;
+
 
     if (isHomepage) {
 
         await animateHomepage();
 
     } else {
+
         const background =
             document.querySelector(".hero-background");
 
         const overlay =
             document.querySelector(".hero-overlay");
 
+
         background?.classList.add(
             "focused",
             "parallax-ready"
         );
 
-        overlay?.classList.add(
-            "focused",
-            "project-mode"
-        );
+        overlay?.classList.add("focused");
+
+
+        // Determine the appropriate visual state
+
+        updatePageAppearance();
 
     }
 
-    document.documentElement.classList.add("homepage-ready");
+
+    document.documentElement.classList.add(
+        "homepage-ready"
+    );
 
 });

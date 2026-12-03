@@ -2,8 +2,52 @@ const pageContent = document.querySelector("#page-content");
 
 const heroOverlay = document.querySelector(".hero-overlay");
 
+const heroBackground = document.querySelector(".hero-background");
+
 let isNavigating = false;
 
+function updatePageAppearance() {
+
+    const isHomepage =
+        pageContent.querySelector(".hero-content") !== null;
+
+    const isProjects =
+        pageContent.querySelector(".projects-view") !== null;
+
+    const isDevlog =
+        pageContent.querySelector(".devlog") !== null;
+
+
+    // Background blur
+
+    heroBackground.classList.toggle(
+        "devlog-mode",
+        isDevlog
+    );
+
+
+    // Overlay darkness
+
+    heroOverlay.classList.toggle(
+        "project-mode",
+        isProjects
+    );
+
+    heroOverlay.classList.toggle(
+        "devlog-mode",
+        isDevlog
+    );
+
+
+    // Restore homepage text if needed
+
+    if (isHomepage) {
+
+        restoreHomepage();
+
+    }
+
+}
 
 async function loadPage(url) {
 
@@ -52,37 +96,13 @@ async function loadPage(url) {
 
       });
 
-    const isHomepage =
-      newContent.querySelector(".hero-content") !== null;
-
-    pageContent.inert = true;
-
-    pageContent.classList.add("is-hidden");
-
-    const reducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    await sleep(reducedMotion ? 0 : 400);
-
-
-
     pageContent.innerHTML = newContent.innerHTML;
 
     pageContent.scrollTop = 0;
 
     document.title = doc.title;
 
-    heroOverlay.classList.toggle(
-      "project-mode",
-      !isHomepage
-    );
-
-    if (isHomepage) {
-
-      restoreHomepage();
-
-    }
+   updatePageAppearance();
 
     await new Promise(resolve => {
 
